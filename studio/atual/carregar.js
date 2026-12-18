@@ -1,6 +1,6 @@
 // Stable entry for both installation addresses. Resolve the release at editor startup.
 const directory=new URL("./",import.meta.url);
-const bundled="1.39.1";
+const bundled="1.40.0";
 export async function start(editor,...args){
  let version=bundled;
  try{
