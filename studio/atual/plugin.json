@@ -1,0 +1,13 @@
+{
+  "name": "MicroGlyphs Studio",
+  "version": "1.39.1",
+  "init": "carregar.js",
+  "function": "start",
+  "entry-points": [
+    {
+      "type": "editor",
+      "script": "carregar.js",
+      "function": "start"
+    }
+  ]
+}
