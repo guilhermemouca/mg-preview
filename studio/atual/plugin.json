@@ -1,6 +1,6 @@
 {
   "name": "MicroGlyphs Studio",
-  "version": "1.41.0",
+  "version": "1.42.0",
   "init": "carregar.js",
   "function": "start",
   "entry-points": [
